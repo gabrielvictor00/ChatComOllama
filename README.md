@@ -1,4 +1,4 @@
-# Gerador de Boas Práticas de Desenvolvimento com Ollama
+# Gerador de boas práticas de desenvolvimento com Ollama
 
 Este projeto é uma aplicação de console em Python que utiliza a API do Ollama para fornecer boas práticas sobre diversos tópicos de programação.
 
